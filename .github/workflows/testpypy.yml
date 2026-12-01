@@ -9,13 +9,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ macos-latest, windows-latest, ubuntu-22.04-arm, macos-15-intel, ubuntu-24.04 ]
+        os: [ macos-26, windows-latest, ubuntu-22.04-arm, macos-15-intel, ubuntu-24.04 ]
         python-version:
         - 'pypy3.12' # the latest available version of PyPy that supports Python 3.7
         
     steps:
     - uses: actions/checkout@v6
-    - uses: actions/setup-python@v7
+    - uses: v-HarithaVattikuti/setup-python@pypyupg
       with:
         python-version: ${{ matrix.python-version }}
     - name: Downgrade pip

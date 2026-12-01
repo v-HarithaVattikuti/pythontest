@@ -9,9 +9,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ macos-latest, windows-latest, ubuntu-22.04-arm, macos-15-intel, ubuntu-latest, windows-11-arm ]
+        os: [ macos-latest, windows-latest, ubuntu-22.04-arm, macos-15-intel, ubuntu-24.04 ]
         python-version:
-        - 'pypy3.11' # the latest available version of PyPy that supports Python 3.7
+        - 'pypy3.12' # the latest available version of PyPy that supports Python 3.7
         
     steps:
     - uses: actions/checkout@v6

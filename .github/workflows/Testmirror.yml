@@ -22,7 +22,7 @@ jobs:
       # so the job actually contacts the mirror instead of short-circuiting on
       # the tool cache.
       - name: setup-python with explicit mirror
-        uses: riseproject-dev/setup-python@main
+        uses: actions/setup-python@main
         with:
           python-version: ${{ matrix.vers }}
           check-latest: true
@@ -49,7 +49,7 @@ jobs:
       # so the job actually contacts the mirror instead of short-circuiting on
       # the tool cache.
       - name: setup-python with explicit mirror
-        uses: riseproject-dev/setup-python@main
+        uses: actions/setup-python@main
         with:
           python-version: ${{ matrix.vers }}
           mirror: https://raw.githubusercontent.com/actions/python-versions/refs/heads/main
